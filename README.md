@@ -27,4 +27,5 @@ Interactive Power BI dashboard analyzing Virat Kohli's IPL performance for Royal
 
 ## Author
 
-Sanjay Marimuthu
+GAAUTAM RISHI
+
